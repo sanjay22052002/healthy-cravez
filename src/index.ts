@@ -4,6 +4,7 @@ import connectDB from "./db/dbconfig";
 import foodItemRoutes from "./routes/foodItem.route"
 import userRoutes from "./routes/user.route";
 import storeRoutes from "./routes/store.route";
+import userlogRoute from "./routes/userlog.route";
 
 
 const app = express();
@@ -19,6 +20,7 @@ connectDB();
 app.use("/api", foodItemRoutes);
 app.use("/api", userRoutes);
 app.use("/api", storeRoutes);
+app.use("/api", userlogRoute);
 
 
 app.listen(port, () => {
